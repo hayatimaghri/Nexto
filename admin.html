@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexto - Gestion des files d'attente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Panel">
+        <span class="logo">+</span>
+        <h1>Nexto</h1>
+        <div class="admin">Admin Panel</div>
+        <nav>
+            <ul class="nav-menu"></ul>
+            <li><a href="landing.html" class="active">Accueil</a></li>
+        </nav>
+     </header>
+     <main class="admin">
+        <section class="adm-ticket">
+            <p>Information sur le ticket actuel et le guichet</p>
+            <h2>Numéro actuel</h2>
+            <p>A042</p>
+            <h3>Guichet</h3>
+            <p>03</p>
+        </section>
+        <section class="actions">
+            <button> ➡ Appeler suivant</button>
+             <button class="action">✖ Annuler ticket</button>
+             <button class="action">🔄 Réinitialiser</button>
+             <div class="card-historique">
+                <h3> Historique des tickets terminés</h3>
+                <table> 
+                    <tr>
+                        <th>Numéro</th>
+                        <th>Heure</th>
+                        <th>Guichet</th>
+                        <th>Statut</th>
+                </tr>
+                <tr><td>A041</td><td>14:32</td><td>03</td><td>Terminé</td></tr>
+                <tr><td>A040</td><td>14:28</td><td>02</td><td>Terminé</td></tr>
+                <tr><td>A039</td><td>14:25</td><td>01</td><td>Terminé</td></tr>
+                <tr><td>A038</td><td>14:20</td><td>03</td><td>Terminé</td></tr>
+                <tr><td>A037</td><td>14:15</td><td>02</td><td>Terminé</td></tr>
+                    </tr>
+                </table>
+             </div>
+        </section>
+        <section class="right">
+            <div class="file-right">
+                <h2>File d'attente</h2>
+                <p class="count">Ticket en attente <span>8</span></p>
+                <div class="item-active">
+                     <div>
+                <strong>A043</strong>
+                <p>Temps d'attente: 12 min</p>
+            </div>
+            <button class="next">Suivant</button>
+        </div>
+         <div class="queue-item"><strong>A044</strong><p>Temps d'attente: 14 min</p></div>
+        <div class="queue-item"><strong>A045</strong><p>Temps d'attente: 19 min</p></div>
+        <div class="queue-item"><strong>A046</strong><p>Temps d'attente: 24 min</p></div>
+        <div class="queue-item"><strong>A047</strong><p>Temps d'attente: 30 min</p></div>
+        <div class="queue-item"><strong>A048</strong><p>Temps d'attente: 34 min</p></div>
+        <div class="queue-item"><strong>A049</strong><p>Temps d'attente: 38 min</p></div>
+    </div>
+                
+    </div>
+        </section>
+     </main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexto - Gestion des files d'attente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="landing.html" class="active">Accueil</a></li>
+                <li><a href="admin.html">admin</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="list-container">
+        <h1>File d'attente </h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Numéro</th>
+                    <th>Service</th>
+                    <th>Statut</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>A23</td>
+                    <td>Dépôt</td>
+                    <td><button class="status">En cours</button></td>
+                </tr>
+                <tr>
+                    <td>A24</td>
+                    <td>Retrait</td>
+                    <td><button class="status">En attente</button></td>
+                </tr>
+                <tr>
+                    <td>A22</td>
+                    <td>Dépôt</td>
+                    <td><button class="status">Terminé</button></td>
+                </tr>
+                <tr>
+                    <td>A25</td>
+                    <td>Consultation</td>
+                    <td><button class="status">En attente</button></td>
+                </tr>
+                <tr>
+                    <td>A26</td>
+                    <td>Retrait</td>
+                    <td><button class="status">En attente</button></td>
+                </tr>
+             </tbody>
+        </table>
+        <p>⏱ Temps estimé d'attente : 12 minutes</p>
+        <button>Actualiser</button>
+    </main>
+    
+</body>
+</html>
